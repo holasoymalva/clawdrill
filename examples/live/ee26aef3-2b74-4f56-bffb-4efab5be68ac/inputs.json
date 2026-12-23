@@ -1,0 +1,16 @@
+{
+  "initial": {
+    "release": "v2",
+    "seed": 42
+  },
+  "state": "121c696094cb4ac63ad893e615639d264c878fe8372298873e24c58a69b2550e",
+  "evidence": {
+    "deploy": "checkout switched v1 -> v2",
+    "trace": "checkout timed out after 10ms",
+    "latencyMs": 86,
+    "timeoutMs": {
+      "v1": 500,
+      "v2": 10
+    }
+  }
+}

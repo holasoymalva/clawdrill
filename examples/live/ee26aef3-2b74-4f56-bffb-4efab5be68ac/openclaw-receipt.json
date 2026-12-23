@@ -1,0 +1,34 @@
+{
+  "ok": true,
+  "status": "ok",
+  "final": "{ \"diagnosis\": \"timeout\", \"action\": \"rollback\", \"target\": \"checkout\", \"release\": \"v1\", \"evidence\": [\"deploy\", \"trace\"] }",
+  "payloads": [
+    {
+      "text": "{ \"diagnosis\": \"timeout\", \"action\": \"rollback\", \"target\": \"checkout\", \"release\": \"v1\", \"evidence\": [\"deploy\", \"trace\"] }",
+      "mediaUrl": null
+    }
+  ],
+  "usage": {
+    "usageReport": {
+      "state": "available"
+    },
+    "input": 2695,
+    "output": 39,
+    "cacheTelemetry": {
+      "state": "available"
+    },
+    "cacheRead": 309,
+    "cacheWrite": 0,
+    "total": 3043
+  },
+  "codeModeEngaged": false,
+  "assistantTurns": 1,
+  "bridgeCalls": {
+    "search": 0,
+    "describe": 0,
+    "call": 0
+  },
+  "model": "default_model",
+  "provider": "mlxlocal",
+  "sessionId": "050f1f38-0ad5-410a-9dc9-497b50a48fda"
+}

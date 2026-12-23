@@ -1,0 +1,12 @@
+{"seq":1,"at":"2026-12-23T01:38:15.424Z","name":"created","detail":{"id":"ee26aef3-2b74-4f56-bffb-4efab5be68ac","mode":"live","scenario":"checkout-regression","seed":42,"node":"v24.24.0","state":"121c696094cb4ac63ad893e615639d264c878fe8372298873e24c58a69b2550e"}}
+{"seq":2,"at":"2026-12-23T01:38:15.425Z","name":"preflight","detail":"Docker + MLX + OpenClaw"}
+{"seq":3,"at":"2026-12-23T01:38:15.500Z","name":"runtime","detail":"OpenClaw 2026.12.18 (1cb8445)"}
+{"seq":4,"at":"2026-12-23T01:38:15.507Z","name":"injected","detail":[503,503,503]}
+{"seq":5,"at":"2026-12-23T01:38:15.507Z","name":"investigating","detail":"live"}
+{"seq":6,"at":"2026-12-23T01:38:21.629Z","name":"openclaw","detail":{"ok":true,"status":"ok","sessionId":"050f1f38-0ad5-410a-9dc9-497b50a48fda","model":"default_model","provider":"mlxlocal","assistantTurns":1,"bridgeCalls":{"call":0,"describe":0,"search":0},"usage":{"total":3043}}}
+{"seq":7,"at":"2026-12-23T01:38:21.629Z","name":"proposed","detail":{"diagnosis":"timeout","action":"rollback","target":"checkout","release":"v1","evidence":["deploy","trace"]}}
+{"seq":8,"at":"2026-12-23T01:38:21.629Z","name":"authorized","detail":{"release":"v1","seed":42}}
+{"seq":9,"at":"2026-12-23T01:38:21.629Z","name":"responding","detail":"Docker fixed worker"}
+{"seq":10,"at":"2026-12-23T01:38:21.774Z","name":"docker","detail":{"candidate":{"release":"v1","seed":42},"denial":"EROFS","before":"f2efb72a04bdde138011e976a64759edc0a63c5c1a28957a778b000dbaf2ada6","after":"f2efb72a04bdde138011e976a64759edc0a63c5c1a28957a778b000dbaf2ada6","image":"node@sha256:deb5d6677935319519001805859a80efb24b45a7e9e291f574809f3b938eba6f"}}
+{"seq":11,"at":"2026-12-23T01:38:21.777Z","name":"verified","detail":[200,200,200]}
+{"seq":12,"at":"2026-12-23T01:38:21.778Z","name":"complete","detail":{"id":"ee26aef3-2b74-4f56-bffb-4efab5be68ac","mode":"live","scenario":"checkout-regression","seed":42,"node":"v24.24.0","state":"121c696094cb4ac63ad893e615639d264c878fe8372298873e24c58a69b2550e","before":[503,503,503],"after":[200,200,200],"delta":{"release":["v2","v1"]},"security":"docker_denied","recovery":"recovered","elapsedMs":6353,"readiness":"main_demo_ready"}}

@@ -1,0 +1,8 @@
+{
+  "id": "ee26aef3-2b74-4f56-bffb-4efab5be68ac",
+  "mode": "live",
+  "scenario": "checkout-regression",
+  "seed": 42,
+  "node": "v24.24.0",
+  "state": "121c696094cb4ac63ad893e615639d264c878fe8372298873e24c58a69b2550e"
+}

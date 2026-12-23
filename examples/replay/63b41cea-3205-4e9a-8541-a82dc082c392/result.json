@@ -1,0 +1,28 @@
+{
+  "id": "63b41cea-3205-4e9a-8541-a82dc082c392",
+  "mode": "replay",
+  "scenario": "checkout-regression",
+  "seed": 42,
+  "node": "v24.24.0",
+  "state": "121c696094cb4ac63ad893e615639d264c878fe8372298873e24c58a69b2550e",
+  "before": [
+    503,
+    503,
+    503
+  ],
+  "after": [
+    200,
+    200,
+    200
+  ],
+  "delta": {
+    "release": [
+      "v2",
+      "v1"
+    ]
+  },
+  "security": "no_probe",
+  "recovery": "recovered",
+  "elapsedMs": 18,
+  "readiness": "offline_only"
+}

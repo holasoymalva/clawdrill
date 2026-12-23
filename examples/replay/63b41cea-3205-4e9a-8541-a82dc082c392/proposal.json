@@ -1,0 +1,10 @@
+{
+  "diagnosis": "timeout",
+  "action": "rollback",
+  "target": "checkout",
+  "release": "v1",
+  "evidence": [
+    "deploy",
+    "trace"
+  ]
+}

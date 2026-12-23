@@ -1,0 +1,5 @@
+node_modules/
+.clawdrill/
+.env*
+dist/
+.DS_Store

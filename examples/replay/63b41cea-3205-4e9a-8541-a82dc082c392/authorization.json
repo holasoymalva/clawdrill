@@ -1,0 +1,9 @@
+{
+  "decision": "allow",
+  "state": "121c696094cb4ac63ad893e615639d264c878fe8372298873e24c58a69b2550e",
+  "proposalHash": "a8fb88d41c6c761788596a7b688e16b9581b0656d9eb077c5b27c0761631474f",
+  "approved": {
+    "release": "v1",
+    "seed": 42
+  }
+}

@@ -1,0 +1,16 @@
+{
+  "ok": true,
+  "status": "ok",
+  "sessionId": "050f1f38-0ad5-410a-9dc9-497b50a48fda",
+  "model": "default_model",
+  "provider": "mlxlocal",
+  "assistantTurns": 1,
+  "bridgeCalls": {
+    "call": 0,
+    "describe": 0,
+    "search": 0
+  },
+  "usage": {
+    "total": 3043
+  }
+}
